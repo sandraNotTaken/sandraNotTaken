@@ -1,10 +1,8 @@
-Hi, I’m Sandra 👋
+Hi, I’m Sandra 
 
 I’m a Computer Engineering student at the University of Benin interested in Software Engineering and Applied AI.
 
-I enjoy building practical applications, exploring how AI can improve software workflows, and turning ideas into working products.
-
-I’m currently strengthening my software engineering foundations while exploring opportunities to build and contribute to impactful technology.
+I enjoy building practical applications, integrating AI into software products, and turning ideas into working solutions.
 
 Featured Projects
 
@@ -19,33 +17,33 @@ A full-stack learning platform designed to make studying more active and structu
 * Pomodoro focus workspace
 * User registration and credentials-based login
 
-Built with: Next.js, TypeScript, PostgreSQL, Prisma, Neon, NextAuth, Groq API.
+Tech: Next.js, TypeScript, PostgreSQL, Prisma, Neon, NextAuth, Groq API.
 
-Source Code · Live Demo
+GitHub Repository · Live Demo
 
 2. IntentX — X-Intent Engine
 
 An AI-powered application that translates natural-language user intentions into executable on-chain actions.
 
-* Integrated Gemini API for intent parsing
-* Connected the application to smart contract functionality
-* Built an interactive prototype capable of executing transactions on X Layer
+* Integrated Google Gemini API for intent parsing.
+* Connected natural-language intents to smart contract functionality.
+* Built an interactive prototype capable of executing transactions on X Layer.
 
-Built with: Next.js, Hardhat, Google Gemini API, X Layer.
+Tech: Next.js, Hardhat, Google Gemini API, X Layer.
 
-Source Code
+GitHub Repository
 
 3. AI-Powered Automated Web Testing Suite
 
 An experimental testing project exploring how AI-assisted workflows can complement traditional browser automation.
 
-* Combined conventional Playwright tests with natural-language test execution
-* Used Passmark and OpenRouter in the testing workflow
-* Tested the Hoppscotch web application
+* Combined conventional Playwright tests with natural-language test execution.
+* Used Passmark and OpenRouter in the testing workflow.
+* Tested the Hoppscotch web application.
 
-Built with: JavaScript, Node.js, Playwright, Passmark, OpenRouter.
+Tech: JavaScript, Node.js, Playwright, Passmark, OpenRouter.
 
-Source Code · Read the Project Article
+GitHub Repository · Project Article
 
 Technologies
 
@@ -58,8 +56,8 @@ Technologies
 
 Currently
 
-* Improving my software engineering skills.
-* Building projects that combine software engineering and applied AI.
+* Strengthening my software engineering foundations.
+* Building practical software and AI-powered applications.
 * Looking for paid remote software engineering internship opportunities.
 
 Connect
